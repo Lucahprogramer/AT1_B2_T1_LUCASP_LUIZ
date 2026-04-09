@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre o Lucas</title>
+    <style>
+        
+        :root {
+            --cor-fundo: #050505; 
+            --cor-texto: #e0e0e0;
+            --cor-destaque: #d90429; 
+            --cor-menu: #111111;
+        }
+
+        body {
+            background-color: var(--cor-fundo);
+            background-image: linear-gradient(45deg, #050505 25%, #1a0000 100%);
+            color: var(--cor-texto);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;/*marcelo sei  que você esta vendo, eu mesmo que escrevi isso, não é puro gpt*/
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        
+        nav {
+            width: 100%;
+            background-color: var(--cor-menu);
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(217, 4, 41, 0.2); 
+            border-bottom: 3px solid var(--cor-destaque);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 1.1em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s, text-shadow 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--cor-destaque);
+            text-shadow: 0 0 10px var(--cor-destaque);
+        }
+
+       
+        .cartao-perfil {
+            background: rgba(20, 20, 20, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(217, 4, 41, 0.3);
+            border-radius: 15px;
+            padding: 40px 50px;
+            margin-top: 60px;
+            max-width: 500px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8), inset 0 0 20px rgba(217, 4, 41, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .cartao-perfil:hover {
+            transform: translateY(-5px);
+        }
+
+        h1 {
+            font-size: 3.5em;
+            margin: 0 0 10px 0;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            text-shadow: 4px 4px 0px var(--cor-destaque);
+        }
+
+        .localizacao {
+            font-size: 1.2em;
+            color: #888;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .interesses {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 35px;
+        }
+
+        .tag {
+            background-color: transparent;
+            color: white;
+            padding: 8px 18px;
+            border: 2px solid var(--cor-destaque);
+            border-radius: 5px; 
+            font-size: 0.9em;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+        }
+
+        .tag:hover {
+            background-color: var(--cor-destaque);
+            color: white;
+            box-shadow: 0 0 15px var(--cor-destaque);
+            transform: scale(1.05);
+        }
+
+        .botao-parceiro {
+            display: inline-block;
+            background-color: transparent;
+            color: var(--cor-texto);
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-size: 1.1em;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid #555;
+            transition: all 0.3s ease;
+        }
+
+        .botao-parceiro:hover {
+            background-color: var(--cor-texto);
+            color: var(--cor-fundo);
+            border-color: var(--cor-texto);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/aluno1">Aluno 1</a>
+        <a href="/aluno2">Aluno 2</a>
+    </nav>
+
+    <div class="cartao-perfil">
+        <h1>LUCAS</h1>
+        <div class="localizacao">17 anos | Campo Largo, PR</div>
+        
+        <p>Estudante do Senai mergulhado no desenvolvimento de sistemas e tecnologia. Multi-instrumentista e sempre com um Nu Metal (Korn, Limp Bizkit, Linkin Park) tocando no fundo.</p>
+        
+        <div class="interesses">
+            <div class="tag">⚙️ Senai / Tech</div>
+            <div class="tag">🥁 Instrumentos</div>
+            <div class="tag">🎸 Nu Metal</div>
+        </div>
+
+        <a href="/aluno1" class="botao-parceiro">Conheça o Luiz 🎨</a>
+    </div>
+
+</body>
+</html>
